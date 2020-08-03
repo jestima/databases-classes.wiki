@@ -1,4 +1,5 @@
-Welcome to the databases-classes wiki!
+These contents have been created to support teaching database systems to bachelor students. They will cover several aspects of database systems, from design to implementation and optimization. Together with these materials, there are also a series of videos on Youtube [**TODO: _provide the link_**] which supplement the written content.
+
 
 * [[1. Introduction]]
 * [[2. Database Design]]
