@@ -4,7 +4,7 @@ Below is how the material is structured:
 * [[1. Introduction]]
 * [[2. Database Design]]
 * [[3. Relational Model]]
-* [[4. Storage Management and Indexing]]
+* [[4. SQL]]
 * [[5. Query Processing and Optimization]]
 * [[6. Transaction Management]]
 
