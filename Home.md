@@ -3,7 +3,7 @@ These contents have been created to support teaching database systems to bachelo
 Below is how the material is structured:
 * [[1. Introduction]]
 * [[2. Database Design]]
-* [[3. Relational Languages]]
+* [[3. Relational Model]]
 * [[4. Storage Management and Indexing]]
 * [[5. Query Processing and Optimization]]
 * [[6. Transaction Management]]
